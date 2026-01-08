@@ -1,0 +1,13 @@
+# Power BI specific
+*.pbix
+!netflix-eda.pbix
+*.pbit
+
+# Data files (optional - usually better not to commit large datasets)
+*.csv
+*.xlsx
+*.json
+
+# System files
+.DS_Store
+Thumbs.db
